@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reģistrācija | Restorāns "Atlas"</title>
+  <link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+  <main class="login-page-main">
+    <section class="login-card-page register-card-page">
+      <a href="login.html" class="back-link">← Atpakaļ uz pieslēgšanos</a>
+      <p class="section-label">Jauns konts</p>
+      <h1>Izveidot kontu</h1>
+      <p class="auth-small-text">Aizpildi datus. Pēc veiksmīgas reģistrācijas tevi pārsūtīs atpakaļ uz pieslēgšanās lapu.</p>
+
+      <form class="auth-form single-auth-form" id="register-form">
+        <input type="text" id="register-name" placeholder="Vārds">
+        <input type="email" id="register-email" placeholder="E-pasts">
+        <input type="password" id="register-password" placeholder="Parole vismaz 6 simboli">
+        <input type="password" id="register-password-repeat" placeholder="Atkārtot paroli">
+        <button type="submit">Reģistrēties</button>
+        <p id="register-message" class="form-message"></p>
+      </form>
+
+      <div class="auth-bottom-actions">
+        <span>Jau ir konts?</span>
+        <a href="login.html" class="text-button">Pieslēgties</a>
+      </div>
+    </section>
+  </main>
+
+  <script src="src/script.js"></script>
+</body>
+</html>

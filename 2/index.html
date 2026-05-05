@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Restorāns "Atlas"</title>
+  <link rel="stylesheet" href="src/style.css">
+</head>
+
+<body>
+  <header>
+    <h1>Restorāns "Atlas"</h1>
+    <nav>
+  <div class="nav-container">
+    <a href="#Home"><span>Home</span></a>
+    <a href="#About"><span>About</span></a>
+    <a href="#Booking"><span>Rezervācija</span></a>
+    <a href="#Admin"><span>Admin</span></a>
+    <div class="dropdown">
+      <a href="#"><span>Services ▾</span></a>
+      <div class="dropdown-content">
+      <a href="#"><span>Catering</span></a>
+      <a href="#"><span>Private Events</span></a>
+      <a href="#"><span>Online Orders</span></a>
+  </div>
+    </div>
+    <a href="#Contact"><span>Contact</span></a>
+  </div>
+
+  <div class="hamburger" id="hamburger">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+</nav>
+    <button class="dark-toggle" onclick="toggleDarkMode()">🌙 Dark Mode</button>
+  </header>
+
+  <hr class="divider">
+<div class="search-container">
+  <input type="text" id="search-input" placeholder="🔍 Meklēt ēdienu...">
+</div>
+
+  <main id="Home">
+    <div class="cards-container">
+      <div class="cards">
+        <img src="https://wp.expatexplore.com/wp-content/uploads/2024/01/Ceppelinai.jpg" alt="Product 1">
+        <h2>Lietuva</h2>
+        <p>Cepelīni – īsts Lietuvas kulinārijas lepnums...</p>
+        <button>Vairāk</button>
+      </div><div class="cards">
+        <img src="https://www.willflyforfood.net/wp-content/uploads/2021/07/lithuanian-food-saltibarsciai.jpg.webp" alt="Product 2">
+        <h2>Latvija</h2>
+        <p>Latvijas aukstā zupa – atsvaidzinošs vasaras ēdiens...</p>
+        <button>Vairāk</button>
+      </div><div class="cards">
+        <img src="https://www.toptravelsights.com/wp-content/uploads/2020/08/Estonian-Mulgipuder-with-Barley-Sausages-1024x576.jpg" alt="Product 3">
+        <h2>Igaunija</h2>
+        <p>Mulgipuder – īsts igauņu klasikas ēdiens...</p>
+        <button>Vairāk</button>
+      </div><div class="cards">
+        <img src="https://placehold.co/600x400?text=Ediens+4" alt="Product 4">
+        <h2>Ēdiens 4</h2>
+        <p>Šeit būs īss apraksts par ēdienu 4.</p>
+        <button>Vairāk</button>
+      </div><div class="cards">
+        <img src="https://placehold.co/600x400?text=Ediens+5" alt="Product 5">
+        <h2>Ēdiens 5</h2>
+        <p>Šeit būs īss apraksts par ēdienu 5.</p>
+        <button>Vairāk</button>
+      </div><div class="cards">
+        <img src="https://placehold.co/600x400?text=Ediens+6" alt="Product 6">
+        <h2>Ēdiens 6</h2>
+        <p>Šeit būs īss apraksts par ēdienu 6.</p>
+        <button>Vairāk</button>
+      </div><div class="cards">
+        <img src="https://placehold.co/600x400?text=Ediens+7" alt="Product 7">
+        <h2>Ēdiens 7</h2>
+        <p>Šeit būs īss apraksts par ēdienu 7.</p>
+        <button>Vairāk</button>
+      </div><div class="cards">
+        <img src="https://placehold.co/600x400?text=Ediens+8" alt="Product 8">
+        <h2>Ēdiens 8</h2>
+        <p>Šeit būs īss apraksts par ēdienu 8.</p>
+        <button>Vairāk</button>
+      </div><div class="cards">
+        <img src="https://placehold.co/600x400?text=Ediens+9" alt="Product 9">
+        <h2>Ēdiens 9</h2>
+        <p>Šeit būs īss apraksts par ēdienu 9.</p>
+        <button>Vairāk</button>
+      </div><div class="cards">
+        <img src="https://placehold.co/600x400?text=Ediens+10" alt="Product 10">
+        <h2>Ēdiens 10</h2>
+        <p>Šeit būs īss apraksts par ēdienu 10.</p>
+        <button>Vairāk</button>
+      </div><div class="cards">
+        <img src="https://placehold.co/600x400?text=Ediens+11" alt="Product 11">
+        <h2>Ēdiens 11</h2>
+        <p>Šeit būs īss apraksts par ēdienu 11.</p>
+        <button>Vairāk</button>
+      </div><div class="cards">
+        <img src="https://placehold.co/600x400?text=Ediens+12" alt="Product 12">
+        <h2>Ēdiens 12</h2>
+        <p>Šeit būs īss apraksts par ēdienu 12.</p>
+        <button>Vairāk</button>
+      </div><div class="cards">
+        <img src="https://placehold.co/600x400?text=Ediens+13" alt="Product 13">
+        <h2>Ēdiens 13</h2>
+        <p>Šeit būs īss apraksts par ēdienu 13.</p>
+        <button>Vairāk</button>
+      </div><div class="cards">
+        <img src="https://placehold.co/600x400?text=Ediens+14" alt="Product 14">
+        <h2>Ēdiens 14</h2>
+        <p>Šeit būs īss apraksts par ēdienu 14.</p>
+        <button>Vairāk</button>
+      </div><div class="cards">
+        <img src="https://placehold.co/600x400?text=Ediens+15" alt="Product 15">
+        <h2>Ēdiens 15</h2>
+        <p>Šeit būs īss apraksts par ēdienu 15.</p>
+        <button>Vairāk</button>
+      </div></div>
+  </main>
+  
+        <!-- MODAL -->
+      <div id="modal" class="modal">
+        <div class="modal-content">
+          <span class="close" onclick="closeModal()">&times;</span>
+          <h2 id="modal-title">Vairāk informācijas</h2>
+          <p id="modal-text">Šeit būs detalizētāka informācija par izvēlēto ēdienu.</p>
+        </div>
+      </div>
+
+    <hr class="divider">
+
+  <section class="info-section" id="About">
+    <div class="circle-box">
+      <h2>About</h2>
+      <p>Restorāns "Atlas" piedāvā Baltijas virtuves garšu apvienojumu.</p>
+    </div>
+    <div class="image-box"></div>
+  </section>
+
+
+  <hr class="divider">
+
+  <section class="booking-section" id="Booking">
+    <div class="booking-text">
+      <p class="section-label">Galdiņa rezervācija</p>
+      <h2>Rezervējiet galdiņu restorānā "Atlas"</h2>
+      <p>Aizpildiet formu, un rezervācija tiks saglabāta pārlūkā. Šo daļu vēlāk var savienot ar datu bāzi.</p>
+      <div class="booking-benefits">
+        <span>Ātra pieteikšana</span>
+        <span>Datu validācija</span>
+        <span>LocalStorage saglabāšana</span>
+      </div>
+    </div>
+
+    <form class="booking-form" id="booking-form">
+      <div class="form-row">
+        <label for="booking-name">Vārds</label>
+        <input type="text" id="booking-name" placeholder="Ievadiet vārdu">
+      </div>
+
+      <div class="form-row">
+        <label for="booking-phone">Telefons</label>
+        <input type="tel" id="booking-phone" placeholder="+371 12345678">
+      </div>
+
+      <div class="form-row two-columns">
+        <div>
+          <label for="booking-date">Datums</label>
+          <input type="date" id="booking-date">
+        </div>
+        <div>
+          <label for="booking-time">Laiks</label>
+          <input type="time" id="booking-time">
+        </div>
+      </div>
+
+      <div class="form-row two-columns">
+        <div>
+          <label for="booking-guests">Viesu skaits</label>
+          <input type="number" id="booking-guests" min="1" max="20" placeholder="2">
+        </div>
+        <div>
+          <label for="booking-hall">Zāle</label>
+          <select id="booking-hall">
+            <option value="">Izvēlieties zāli</option>
+            <option value="Baltijas zāle">Baltijas zāle</option>
+            <option value="Eiropas zāle">Eiropas zāle</option>
+            <option value="Ģimenes zāle">Ģimenes zāle</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <label for="booking-comment">Komentārs</label>
+        <textarea id="booking-comment" rows="3" placeholder="Piemēram: galds pie loga"></textarea>
+      </div>
+
+      <button type="submit">Rezervēt galdiņu</button>
+      <p id="booking-message" class="form-message"></p>
+    </form>
+
+    <div class="booking-list-box">
+      <h3>Pēdējās rezervācijas</h3>
+      <div id="booking-list" class="booking-list"></div>
+    </div>
+  </section>
+
+
+  <hr class="divider">
+
+  <section class="admin-section" id="Admin">
+    <div class="admin-header">
+      <p class="section-label">Vadības panelis</p>
+      <h2>Admin panelis rezervācijām</h2>
+      <p>Šeit administrators var apskatīt visas rezervācijas, mainīt to statusu un dzēst kļūdainus pieteikumus.</p>
+    </div>
+
+    <div class="admin-login" id="admin-login">
+      <h3>Administratora piekļuve</h3>
+      <p>Ievadiet paroli, lai atvērtu vadības paneli.</p>
+      <div class="admin-login-row">
+        <input type="password" id="admin-password" placeholder="Parole: admin123">
+        <button type="button" id="admin-login-btn">Ieiet</button>
+      </div>
+      <p id="admin-message" class="form-message"></p>
+    </div>
+
+    <div class="admin-panel hidden" id="admin-panel">
+      <div class="admin-tools">
+        <div>
+          <strong>Visas rezervācijas:</strong> <span id="admin-booking-count">0</span>
+        </div>
+        <div class="admin-buttons">
+          <button type="button" id="admin-refresh-btn">Atjaunot</button>
+          <button type="button" id="admin-logout-btn">Iziet</button>
+        </div>
+      </div>
+
+      <div class="admin-table-wrap">
+        <table class="admin-table">
+          <thead>
+            <tr>
+              <th>Vārds</th>
+              <th>Telefons</th>
+              <th>Datums</th>
+              <th>Laiks</th>
+              <th>Viesi</th>
+              <th>Zāle</th>
+              <th>Statuss</th>
+              <th>Darbības</th>
+            </tr>
+          </thead>
+          <tbody id="admin-booking-table"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+<div class="weatherw">
+  <div class="containerw">
+      <h2>Vienkāršs Laikapstākļu Meklētājs </h2>
+
+      <input id="cityw" placeholder="Pilsēta..." />
+      <button onclick="searchWeatherw()">Meklēt</button>
+
+      <div class="weather-roww">
+          <div id="resultw"></div>
+              
+          <div class="historyw">
+            <h3>Pēdējie meklējumi:</h3>
+            <div id="historyListw"></div>
+          </div>
+        </div>
+
+    </div>
+  </div>
+  <section class="contact-section" id="Contact">
+    <h2>Kontakti</h2>
+    <div class="contact-container">
+      <div class="contact-info">
+        <p><strong>Adrese:</strong> Rīgas iela 25, Rīga, Latvija</p>
+        <p><strong>Telefons:</strong> +371 123 456 78</p>
+        <p><strong>Email:</strong> atlas@restaurant.lv</p>
+      </div>
+
+
+      <form class="contact-form" id="contact-form">
+  <input type="text" id="name" placeholder="Vārds" required>
+  <input type="email" id="email" placeholder="Jūsu e-pasts" required>
+  <textarea id="message" placeholder="Jūsu ziņa" rows="5" required></textarea>
+  <button type="submit">Sūtīt</button>
+  <p id="form-message" class="form-message"></p>
+</form>
+
+    </div>
+  </section>
+
+
+  
+
+  <footer class="footer">
+    <p>© 2025 Restorāns "Atlas". Visas tiesības aizsargātas.</p>
+  </footer>
+  <script src="src/script.js"></script>
+
+</body>
+</html>

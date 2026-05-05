@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mans kabinets | Restorāns "Atlas"</title>
+  <link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+  <header>
+    <h1>Restorāns "Atlas"</h1>
+    <nav>
+      <div class="nav-container">
+        <a href="index.html#Home"><span>Home</span></a>
+        <a href="account.html"><span>Kabinets</span></a>
+        <a href="index.html#About"><span>About</span></a>
+        <a href="index.html#Booking"><span>Rezervācija</span></a>
+        <a href="index.html#Contact"><span>Contact</span></a>
+      </div>
+      <div class="hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </nav>
+    <button class="dark-toggle" onclick="toggleDarkMode()">🌙 Dark Mode</button>
+    <a href="index.html" class="account-header-btn">← Atpakaļ uz sākumu</a>
+  </header>
+
+  <hr class="divider">
+
+  <main class="account-page-main">
+    <section class="auth-section cabinet-only" id="Account">
+      <div class="auth-info">
+        <p class="section-label">Lietotāja kabinets</p>
+        <h2>Mans kabinets</h2>
+        <p>Šeit lietotājs redz savu profilu. Administratoram papildus tiek parādīts vadības panelis.</p>
+
+        <div class="account-box" id="account-box">
+          <h3>Profils</h3>
+          <p><strong>Vārds:</strong> <span id="profile-name"></span></p>
+          <p><strong>E-pasts:</strong> <span id="profile-email"></span></p>
+          <p><strong>Loma:</strong> <span id="profile-role"></span></p>
+          <button type="button" id="logout-btn">Iziet no konta</button>
+        </div>
+      </div>
+
+      <div class="auth-info user-actions-box">
+        <h3>Ātrās darbības</h3>
+        <p>Parasts lietotājs var veikt rezervāciju, bet administrators var pārvaldīt ēdienu kartītes un rezervācijas.</p>
+        <a href="index.html#Booking" class="account-link-btn">Rezervēt galdiņu</a>
+      </div>
+    </section>
+
+    <section class="admin-section hidden" id="Admin">
+      <div class="admin-header">
+        <p class="section-label">Vadības panelis</p>
+        <h2>Admin panelis</h2>
+        <p>Šī sadaļa ir redzama tikai lietotājam ar administratora lomu. Šeit var pārvaldīt rezervācijas un ēdienu kartītes.</p>
+      </div>
+
+      <div class="admin-panel" id="admin-panel">
+        <div class="admin-tools">
+          <div><strong>Rezervācijas:</strong> <span id="admin-booking-count">0</span></div>
+          <div class="admin-buttons"><button type="button" id="admin-refresh-btn">Atjaunot</button></div>
+        </div>
+
+        <div class="admin-table-wrap">
+          <table class="admin-table">
+            <thead>
+              <tr>
+                <th>Vārds</th><th>Telefons</th><th>Datums</th><th>Laiks</th><th>Viesi</th><th>Zāle</th><th>Statuss</th><th>Darbības</th>
+              </tr>
+            </thead>
+            <tbody id="admin-booking-table"></tbody>
+          </table>
+        </div>
+
+        <hr class="admin-inner-divider">
+
+        <div class="dish-admin-grid">
+          <form class="dish-admin-form" id="dish-form">
+            <h3>Pievienot jaunu ēdienu</h3>
+            <input type="text" id="dish-title" placeholder="Nosaukums / valsts">
+            <input type="url" id="dish-image" placeholder="Attēla URL">
+            <textarea id="dish-description" rows="4" placeholder="Īss apraksts"></textarea>
+            <button type="submit">Pievienot kartīti</button>
+            <p id="dish-message" class="form-message"></p>
+          </form>
+
+          <div class="dish-admin-list-box">
+            <h3>Ēdienu kartītes</h3>
+            <div id="admin-dish-list" class="admin-dish-list"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><p>© 2025 Restorāns "Atlas". Visas tiesības aizsargātas.</p></footer>
+  <script src="src/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pieslēgšanās | Restorāns "Atlas"</title>
+  <link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+  <main class="login-page-main">
+    <section class="login-card-page">
+      <a href="index.html" class="back-link">← Atpakaļ uz sākumu</a>
+      <p class="section-label">Lietotāja konts</p>
+      <h1>Pieslēgties</h1>
+      <p class="auth-small-text">Ievadi savu e-pastu un paroli, lai atvērtu personīgo kabinetu.</p>
+
+      <form class="auth-form single-auth-form" id="login-form">
+        <input type="email" id="login-email" placeholder="E-pasts">
+        <input type="password" id="login-password" placeholder="Parole">
+        <button type="submit">Ieiet kabinetā</button>
+        <p id="login-message" class="form-message"></p>
+      </form>
+
+      <div class="auth-bottom-actions">
+        <button type="button" class="text-button" onclick="forgotPassword()">Aizmirsu paroli</button>
+        <a href="register.html" class="text-button">Izveidot kontu</a>
+      </div>
+
+      <div class="demo-accounts auth-demo-box">
+        <strong>Admin konts testam:</strong><br>
+        E-pasts: <code>admin@atlas.lv</code><br>
+        Parole: <code>admin123</code>
+      </div>
+    </section>
+  </main>
+
+  <script src="src/script.js"></script>
+</body>
+</html>
